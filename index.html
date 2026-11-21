@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Chayma Bouassida — Portfolio</title>
-  <meta name="description" content="Chayma Bouassida — Full-Stack Developer & UI/UX Designer. Portfolio of web, Android and AI-powered projects including PayAssist AI, Smart Diet Planner, and Smart Workout Builder.">
+  <meta name="description" content="Chayma Bouassida — Final-year Software Engineering student, Full-Stack Developer & UI/UX Designer. Portfolio of web, Android and AI-powered projects including PayAssist AI, Smart Diet Planner, and Smart Workout Builder.">
   <meta property="og:title" content="Chayma Bouassida — Portfolio">
   <meta property="og:description" content="Portfolio of web, Android and AI-powered projects.">
   <meta property="og:type" content="website">
@@ -197,6 +197,13 @@
     .hero__description {
       font-size: 1.1rem;
       color: var(--text-secondary);
+      max-width: 550px;
+      margin-bottom: 1rem;
+    }
+    .hero__objective {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--accent-dark);
       max-width: 550px;
       margin-bottom: 2rem;
     }
@@ -391,6 +398,15 @@
     .education-list li {
       margin-bottom: 0.7rem;
       color: var(--text-secondary);
+    }
+    .education-list--tight {
+      margin-bottom: 2rem;
+    }
+    .education-subtitle {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin: 0 0 1rem;
+      color: var(--text-primary);
     }
 
     .contact-links {
@@ -651,6 +667,7 @@
         <span class="hero__greeting">Bonjour, I'm Chayma Bouassida</span>
         <h1 class="hero__title">Full-Stack Developer &<br>UI/UX Designer</h1>
         <p class="hero__description">I design and build digital experiences that feel as beautiful as they are functional — with a soft touch and strong code.</p>
+        <p class="hero__objective">Final-year Software Engineering and Information Systems student seeking a PFE internship in AI-powered applications or full-stack software development.</p>
         <div class="hero__cta">
           <a href="#projects" class="button button--primary">See my work</a>
         </div>
@@ -661,25 +678,54 @@
     </section>
 
     <section class="container reveal">
-      <h2 class="section-title">Tech & Tools</h2>
+      <h2 class="section-title">Tech &amp; Tools</h2>
 
       <div class="skills-group">
-        <p class="skills-group__label">Technical</p>
+        <p class="skills-group__label">Languages</p>
         <div class="skills-list">
-          <span>Python</span><span>Java</span><span>C</span><span>PDDL</span><span>Cisco Packet Tracer</span><span>Qt Designer</span>
-          <span>Jakarta EE (Servlets, JSP)</span><span>Kotlin</span><span>Android</span>
-          <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>PHP</span>
-          <span>MySQL</span><span>SQLite</span><span>PL/SQL</span>
-          <span>Git & GitHub</span><span>FastAPI</span><span>LangChain</span><span>Ollama</span><span>ChromaDB</span>
+          <span>Python</span><span>Java</span><span>Kotlin</span><span>C</span><span>PDDL</span><span>JavaScript</span><span>PHP</span>
         </div>
       </div>
 
       <div class="skills-group">
-        <p class="skills-group__label">Professional</p>
+        <p class="skills-group__label">Web &amp; Mobile</p>
         <div class="skills-list">
-          <span>Responsive Design</span><span>Agile Methodologies</span><span>Problem Solving</span>
-          <span>Team Collaboration</span><span>Adaptability</span><span>Strong Communication</span>
-          <span>Continuous Learning</span><span>Time Management</span>
+          <span>HTML5</span><span>CSS3</span><span>Angular</span><span>Jakarta EE (Servlets / JSP)</span><span>Jetpack Compose</span><span>Android</span>
+        </div>
+      </div>
+
+      <div class="skills-group">
+        <p class="skills-group__label">AI / Backend</p>
+        <div class="skills-list">
+          <span>FastAPI</span><span>LangChain</span><span>Ollama</span><span>ChromaDB</span><span>Node.js</span>
+        </div>
+      </div>
+
+      <div class="skills-group">
+        <p class="skills-group__label">Databases</p>
+        <div class="skills-list">
+          <span>MySQL</span><span>SQLite</span><span>PL/SQL</span><span>Room</span>
+        </div>
+      </div>
+
+      <div class="skills-group">
+        <p class="skills-group__label">Tools &amp; IDEs</p>
+        <div class="skills-list">
+          <span>Git &amp; GitHub</span><span>VS Code</span><span>Eclipse IDE for Enterprise Java and Web Developers (JEE)</span><span>Android Studio</span><span>Qt Designer</span><span>Cisco Packet Tracer</span>
+        </div>
+      </div>
+
+      <div class="skills-group">
+        <p class="skills-group__label">Spoken languages</p>
+        <div class="skills-list">
+          <span>Arabic (native)</span><span>English (advanced)</span><span>French (professional proficiency)</span>
+        </div>
+      </div>
+
+      <div class="skills-group">
+        <p class="skills-group__label">Professional &amp; Soft skills</p>
+        <div class="skills-list">
+          <span>Responsive Design</span><span>Agile Methodologies</span><span>Problem Solving</span><span>Team Collaboration</span><span>Adaptability</span><span>Strong Communication</span><span>Continuous Learning</span><span>Time Management</span><span>Rigor</span><span>Fast learner</span>
         </div>
       </div>
     </section>
@@ -695,8 +741,8 @@
           </div>
           <div class="project-card__content">
             <h3 class="project-card__title">Personal Portfolio</h3>
-            <p class="project-card__description">A personal portfolio website. It features a clean design, responsive layout, and smooth animations to showcase projects and skills.</p>
-            <div class="project-card__tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <p class="project-card__description">A responsive portfolio with dark mode, scroll animations, a project detail modal, and a contact form.</p>
+            <div class="project-card__tech"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
             <div class="project-card__links">
               <a href="https://github.com/bouassidachayma/portfolio.git" class="project-card__link" target="_blank">GitHub →</a>
             </div>
@@ -710,7 +756,7 @@
           </div>
           <div class="project-card__content">
             <h3 class="project-card__title">Business Casual – Meal Platform</h3>
-            <p class="project-card__description">Personalized meal plans based on health profile, allergies, and goals. Includes intelligent recommendations, chatbot, and nutrition info.</p>
+            <p class="project-card__description">Agile team project: a meal platform that generates personalized meal plans from each user's health goals, dietary preferences, and allergies. I designed and implemented the user questionnaire that drives the plan generation.</p>
             <div class="project-card__tech"><span>Angular</span><span>Node.js</span><span>SQLite</span><span>PostMan</span></div>
           </div>
         </div>
@@ -722,7 +768,7 @@
           </div>
           <div class="project-card__content">
             <h3 class="project-card__title">Smart Diet Planner</h3>
-            <p class="project-card__description">A Jakarta EE web app that generates personalized 7‑day meal plans. Users input their profile, health conditions, and allergies; the system queries a MySQL database of 46 meals and filters accordingly. Features an animated UI, calorie progress bars, a nutrition chatbot, and full authentication (login/register with session filter).</p>
+            <p class="project-card__description">A Jakarta EE web app that generates personalized 7-day meal plans from a MySQL database of 46 meals. Features an animated UI, calorie progress bars, a nutrition chatbot, and full authentication (login/register with session filter).</p>
             <div class="project-card__tech"><span>Servlets</span><span>JSP</span><span>JDBC</span><span>MySQL</span></div>
             <div class="project-card__links">
               <a href="https://github.com/bouassidachayma/smart-diet-planner.git" class="project-card__link" target="_blank">GitHub →</a>
@@ -737,7 +783,7 @@
           </div>
           <div class="project-card__content">
             <h3 class="project-card__title">Smart Workout Builder</h3>
-            <p class="project-card__description">A Jakarta EE fitness planner that builds a weekly workout split based on goal, level, equipment, and injuries. It dynamically selects exercises from a database, displays daily volume intensity bars, and includes a coach chatbot.</p>
+            <p class="project-card__description">A Jakarta EE fitness planner that builds a weekly workout split based on goal, level, equipment, and injuries, with dynamic exercise selection from the database, daily volume intensity bars, and an integrated coach chatbot.</p>
             <div class="project-card__tech"><span>Servlets</span><span>JSP</span><span>CSS Grid</span></div>
             <div class="project-card__links">
               <a href="https://github.com/bouassidachayma/smart-workout-builder.git" class="project-card__link" target="_blank">GitHub →</a>
@@ -752,7 +798,7 @@
           </div>
           <div class="project-card__content">
             <h3 class="project-card__title">PayAssist AI – TELNET Internship</h3>
-            <p class="project-card__description">A full-stack Android application backed by a Retrieval-Augmented Generation (RAG) service, intended to give merchants and cashiers instant, documentation-grounded answers to payment-terminal errors, alongside a working transaction and dashboard system.</p>
+            <p class="project-card__description">A full-stack Android app backed by a RAG service that gives merchants and cashiers documentation-grounded answers to payment-terminal errors, with a transaction and dashboard system. Delivered with code, GitHub repository, formal report and final presentation/defense.</p>
             <div class="project-card__tech">
               <span>Kotlin</span><span>Jetpack Compose</span><span>FastAPI</span>
               <span>LangChain</span><span>ChromaDB</span><span>Ollama</span>
@@ -773,30 +819,28 @@
           <div class="timeline__date">July – August 2026</div>
           <h3 class="timeline__title">Software Developer Intern</h3>
           <div class="timeline__company">TELNET INC</div>
-          <p class="timeline__description">Developed PayAssist AI: a full-stack Android app with a RAG backend (FastAPI + LangChain + Ollama) designed to give merchants and cashiers instant, documentation-grounded answers to payment-terminal errors, built with Kotlin, Jetpack Compose, and ChromaDB.</p>
+          <p class="timeline__description">Built PayAssist AI: a full-stack Android app backed by a RAG service giving merchants and cashiers documentation-grounded answers to payment-terminal errors, with a transaction and dashboard system. Delivered the complete project: code, GitHub repository, formal report and final presentation/defense. Stack: Kotlin, Jetpack Compose, FastAPI, LangChain, ChromaDB, Ollama, Hilt, Room.</p>
         </div>
         <div class="timeline__item">
           <div class="timeline__date">2026</div>
           <h3 class="timeline__title">Frontend Developer & UI/UX Designer</h3>
           <div class="timeline__company">Business Casual Project · Agile Team</div>
-          <p class="timeline__description">Within an Agile team, I designed and implemented the core user questionnaire — a dynamic form that captures health goals, dietary preferences, allergies, and medical conditions. The collected data directly powers the platform's personalized meal plan generation, enabling tailored recommendations for each user.</p>
-        </div>
-        <div class="timeline__item">
-          <div class="timeline__date">2026</div>
-          <h3 class="timeline__title">Freelance Web Developer</h3>
-          <div class="timeline__company">Self-employed</div>
-          <p class="timeline__description">Created modern, responsive websites for small businesses. Focus on user-friendly design and performance.</p>
+          <p class="timeline__description">Designed and implemented the user questionnaire (health goals, dietary preferences, allergies) that drives personalized meal-plan generation. Stack: Angular, Node.js, SQLite.</p>
         </div>
       </div>
     </section>
 
     <section id="education" class="container reveal">
       <h2 class="section-title">Education</h2>
+      <ul class="education-list education-list--tight">
+        <li>Bachelor's in Génie Logiciel &amp; Systèmes d'Information – Faculté des Sciences de Sfax (2025–Present)</li>
+        <li>Cycle préparatoire MP (Engineering Preparatory Classes) – Faculté des Sciences de Sfax (2022–2025)</li>
+        <li>Baccalauréat Mathématiques – Tunisia (2022)</li>
+      </ul>
+      <h3 class="education-subtitle">Certifications</h3>
       <ul class="education-list">
-        <li>Baccalauréat Mathématiques – Tunisie (2022)</li>
-        <li>Cycle préparatoire MP d'études ingénieur – Faculté des Sciences de Sfax (2022–2025)</li>
-        <li>Web Developer certification – Gomycode (2025)</li>
-        <li>Bachelor's in Génie Logiciel & Systèmes d'Information – Faculty of Sciences of Sfax (2025–Present)</li>
+        <li>Web Developer Certification – Gomycode (2025)</li>
+        <li>Python Certification – CSF Formation (2023–2024)</li>
       </ul>
     </section>
 
