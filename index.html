@@ -320,6 +320,18 @@
     .project-card:hover .project-card__media img {
       transform: scale(1.02);
     }
+    .project-card .project-card__media--placeholder {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3.2rem;
+      cursor: pointer;
+      position: relative;
+    }
+    .project-card__media--placeholder img {
+      position: absolute;
+      inset: 0;
+    }
     .project-card__content {
       padding: 1.5rem;
     }
@@ -481,6 +493,29 @@
       max-height: 320px;
       object-fit: cover;
       display: block;
+    }
+    .project-modal__switch {
+      display: none;
+      justify-content: center;
+      gap: 0.6rem;
+      padding: 1rem 1.8rem 0;
+    }
+    .project-modal__tab {
+      border: 1px solid var(--border);
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      font-family: 'Inter', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.4rem 1.2rem;
+      border-radius: 40px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .project-modal__tab:hover,
+    .project-modal__tab.active {
+      background: var(--accent);
+      color: white;
     }
     .project-modal__body {
       padding: 1.8rem;
@@ -809,6 +844,69 @@
             </div>
           </div>
         </div>
+
+        <!-- Facial Expression Recognition -->
+        <div class="project-card">
+          <div class="project-card__media">
+            <img src="facial-expression-recognition.png" alt="Facial Expression Recognition project interface" loading="lazy">
+          </div>
+          <div class="project-card__content">
+            <h3 class="project-card__title">Facial Expression Recognition – SVM + HOG</h3>
+            <p class="project-card__description">A machine-learning project on facial expression recognition using the RAF-DB dataset, with HOG features and an SVM classifier, plus a real-time webcam application. Pair project, presented with a Jupyter notebook and a slide deck.</p>
+            <div class="project-card__tech"><span>Python</span><span>SVM</span><span>HOG</span><span>RAF-DB</span><span>Jupyter</span></div>
+            <div class="project-card__links">
+              <a href="https://github.com/bouassidachayma/Facial_Expression_Robustness.git" class="project-card__link" target="_blank">GitHub →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- PayInsight (web + app versions) -->
+        <div class="project-card" data-images="payinsight-web.png,payinsight-app.png" data-labels="Web version,App version">
+          <div class="project-card__media project-card__media--placeholder">
+            <img src="payinsight-web.png" alt="PayInsight web version" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="project-card__content">
+            <h3 class="project-card__title">PayInsight – Payment Monitoring Platform</h3>
+            <p class="project-card__description">A service-oriented platform that centralizes the management, tracking and analysis of electronic payment transactions across four channels: online, mobile, ATM and POS. Available as a web version and a mobile app version. Built with XML/XSD/XPath models, SOAP services (Jakarta XML Web Services + JAXB), a REST API backed by MySQL, and a management dashboard. It monitors transactions only; it never moves money.</p>
+            <div class="project-card__tech"><span>XML/XSD</span><span>XPath</span><span>SOAP</span><span>JAXB</span><span>REST</span><span>MySQL</span></div>
+            <div class="project-card__links">
+              <a href="https://github.com/bouassidachayma/PayInsight.git" class="project-card__link" target="_blank">GitHub →</a>
+            </div>
+          </div>
+          
+        </div>
+
+        <!-- Nabdh Campus -->
+        <div class="project-card">
+          <div class="project-card__media">
+            <img src="nabdh-campus.png" alt="Nabdh Campus Distributed Fault Radar interface" loading="lazy">
+          </div>
+          <div class="project-card__content">
+            <h3 class="project-card__title">Nabdh Campus – Distributed Fault Radar</h3>
+            <p class="project-card__description">A campus fault radar: user reports are grouped into incidents, the impacted classes are identified, and a replacement room is recommended. A distributed Java application using RMI/JNDI, JMS and TCP sockets, structured as a multi-module Maven project. Solo project.</p>
+            <div class="project-card__tech"><span>Java</span><span>RMI</span><span>JNDI</span><span>JMS</span><span>TCP Sockets</span><span>Maven</span></div>
+            <div class="project-card__links">
+              <a href="https://github.com/bouassidachayma/NabdhCampus.git" class="project-card__link" target="_blank" rel="noopener noreferrer">GitHub →</a>
+            </div>
+          </div>
+          
+        </div>
+
+        <!-- MedTracker -->
+        <div class="project-card">
+          <div class="project-card__media">
+            <img src="medtracker.png" alt="MedTracker Android app interface showing home pharmacy medicine list with color-coded expiry dates" loading="lazy">
+          </div>
+          <div class="project-card__content">
+            <h3 class="project-card__title">MedTracker – Home Pharmacy Manager</h3>
+            <p class="project-card__description">A distributed Android app to track home medicines by batch, with color-coded expiry dates, daily notifications, and an offline assistant that suggests usable medicines for a symptom (never expired ones, never doses; a memory aid, not medical advice). A multi-client Java server over TCP sockets syncs accounts and data across devices in real time, with push updates, offline mode, and conflict handling. Includes a 1,756-medicine Tunisian catalogue for autocomplete.</p>
+            <div class="project-card__tech"><span>Java</span><span>Android</span><span>SQLite</span><span>TCP Sockets</span><span>JUnit</span></div>
+            <div class="project-card__links">
+              <a href="https://github.com/bouassidachayma/MedTracker.git" class="project-card__link" target="_blank" rel="noopener noreferrer">GitHub →</a>
+            </div>
+          </div>
+          
+        </div>
       </div>
     </section>
 
@@ -873,6 +971,7 @@
     <div class="project-modal__panel">
       <button class="project-modal__close" id="modalClose" aria-label="Close">&times;</button>
       <img src="" alt="" class="project-modal__img" id="modalImg">
+      <div class="project-modal__switch" id="modalSwitch"></div>
       <div class="project-modal__body">
         <h3 id="modalTitle"></h3>
         <p id="modalDescription"></p>
@@ -910,6 +1009,16 @@
     const modalTech = document.getElementById('modalTech');
     const modalLinks = document.getElementById('modalLinks');
     const modalClose = document.getElementById('modalClose');
+    const modalSwitch = document.getElementById('modalSwitch');
+
+    function showModalImage(src, alt) {
+      modalImg.style.display = 'block';
+      modalImg.alt = alt;
+      modalImg.src = src;
+    }
+    modalImg.addEventListener('error', () => {
+      modalImg.style.display = 'none';
+    });
 
     document.querySelectorAll('.project-card').forEach(card => {
       card.addEventListener('click', (e) => {
@@ -921,8 +1030,34 @@
         const tech = card.querySelector('.project-card__tech');
         const links = card.querySelector('.project-card__links');
 
-        modalImg.src = img.src;
-        modalImg.alt = img.alt;
+        const gallery = card.dataset.images ? card.dataset.images.split(',') : [];
+        const labels = card.dataset.labels ? card.dataset.labels.split(',') : [];
+        modalSwitch.innerHTML = '';
+        if (gallery.length > 1) {
+          const baseTitle = title ? title.textContent : '';
+          gallery.forEach((src, i) => {
+            const label = labels[i] || ('Photo ' + (i + 1));
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'project-modal__tab' + (i === 0 ? ' active' : '');
+            btn.textContent = label;
+            btn.addEventListener('click', () => {
+              showModalImage(src, baseTitle + ' – ' + label);
+              modalSwitch.querySelectorAll('.project-modal__tab').forEach(b => b.classList.toggle('active', b === btn));
+            });
+            modalSwitch.appendChild(btn);
+          });
+          modalSwitch.style.display = 'flex';
+          showModalImage(gallery[0], baseTitle + ' – ' + (labels[0] || 'Photo 1'));
+        } else {
+          modalSwitch.style.display = 'none';
+          if (img) {
+            showModalImage(img.src, img.alt);
+          } else {
+            modalImg.removeAttribute('src');
+            modalImg.style.display = 'none';
+          }
+        }
         modalTitle.textContent = title ? title.textContent : '';
         modalDescription.textContent = description ? description.textContent : '';
         modalTech.innerHTML = tech ? tech.innerHTML : '';
@@ -934,7 +1069,7 @@
 
     function closeModal() {
       modal.classList.remove('open');
-      modalImg.src = '';
+      modalImg.removeAttribute('src');
     }
     modalClose.addEventListener('click', closeModal);
     modal.addEventListener('click', (e) => {
