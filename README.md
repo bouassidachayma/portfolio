@@ -1,40 +1,107 @@
 # Chayma Bouassida — Portfolio
 
-Personal portfolio website showcasing projects, experience, and skills as a Frontend Developer & UI/UX Designer.
+Personal portfolio of **Chayma Bouassida**, final-year Software Engineering and Information Systems student (Faculté des Sciences de Sfax), Full-Stack Developer & UI/UX Designer, seeking a **PFE internship** in AI-powered applications or full-stack software development.
 
 🔗 **Live site:** [bouassidachayma.github.io/portfolio](https://bouassidachayma.github.io/portfolio/)
 
 ## Features
 
-- Responsive single-page layout (desktop + mobile with collapsible nav)
-- Light / dark mode toggle (saved across visits via `localStorage`)
-- Scroll-reveal animations on section entry
-- Project cards with a click-to-expand detail modal (full image, description, tech stack, links)
-- Contact form powered by [Formspree](https://formspree.io) — no backend required
-- SEO basics: meta description, Open Graph tags, JSON-LD `Person` schema
-- Custom SVG favicon
+- Responsive single-page layout for desktop, tablet and mobile, with a collapsible mobile menu
+- Light / dark mode toggle, remembered between visits
+- Smooth scroll-reveal animations
+- Project cards with a detail popup (full image, description, tech stack, GitHub link)
+- Photo switch in the popup for projects that exist in several versions (PayInsight: Web / App)
+- Contact form powered by [Formspree](https://formspree.io), with no backend required
+- SEO basics: meta description, Open Graph tags, JSON-LD `Person` schema, custom SVG favicon
 
-## Tech Stack
+## Sections
+
+| Section | Content |
+| --- | --- |
+| Hero | Introduction and internship objective |
+| Tech & Tools | Languages, web & mobile, AI / backend, distributed systems & web services, databases, tools & IDEs, spoken languages, professional skills |
+| Featured Projects | 9 projects, each with screenshot, description, stack and GitHub link |
+| Experience | TELNET INC internship, Business Casual agile team project |
+| Education | Bachelor's in Génie Logiciel & Systèmes d'Information, CPGE MP, Baccalauréat; Gomycode and CSF Formation certifications |
+| Contact | Contact form, phone, email, GitHub, LinkedIn, Instagram |
+
+## Featured Projects
+
+| Project | Stack |
+| --- | --- |
+| **Personal Portfolio** — this site | HTML5, CSS3, JavaScript |
+| **Business Casual** — meal platform built in an agile team (I designed and implemented the user questionnaire) | Angular, Node.js, SQLite, Postman |
+| **Smart Diet Planner** — personalized 7-day meal plans | Jakarta EE (Servlets, JSP), JDBC, MySQL |
+| **Smart Workout Builder** — weekly workout split generator | Jakarta EE (Servlets, JSP), CSS Grid |
+| **PayAssist AI** — Android app with a RAG service for payment-terminal support (TELNET internship) | Kotlin, Jetpack Compose, FastAPI, LangChain, ChromaDB, Ollama, Hilt, Room |
+| **Facial Expression Recognition** — RAF-DB, HOG features and SVM, with a real-time webcam app | Python, SVM, HOG, Jupyter |
+| **PayInsight** — multi-channel payment monitoring platform (web and app versions) | XML/XSD/XPath, SOAP, JAXB, REST, MySQL |
+| **Nabdh Campus** — distributed campus fault radar | Java, RMI, JNDI, JMS, TCP Sockets, Maven |
+| **MedTracker** — home pharmacy manager with multi-device sync | Java, Android, SQLite, TCP Sockets, JUnit |
+
+## Tech Stack of the Site
 
 - HTML5, CSS3 (custom properties for theming), vanilla JavaScript
-- No build tools or frameworks — everything runs from a single `index.html`
-- [Google Fonts](https://fonts.google.com) (Inter, Playfair Display)
+- No build step and no framework: the whole site is a single `index.html`
+- [Google Fonts](https://fonts.google.com): Inter and Playfair Display
 - [Formspree](https://formspree.io) for form submissions
+- Hosted on GitHub Pages
 
 ## Project Structure
 
 ```
-├── index.html                   # Main site (structure, styles, and scripts in one file)
-├── favicon.svg                  # Site favicon
-├── profile-photo.jpg            # Profile photo 
-├── business-casual.png          # Business Casual screenshot
-├── smart-diet-planner.png       # Smart Diet Planner screenshot
-├── smart-workout-builder.png    # Smart Workout Builder screenshot
-├── personal-portfolio.png       # Personal Portfolio screenshot
-├── payassist-ai.jpg             # PayAssist AI screenshot
+├── index.html                       # Site (structure, styles and scripts)
+├── favicon.svg                      # Favicon
+├── profile-photo.jpg                
+├── personal-portfolio.png           
+├── business-casual.png
+├── smart-diet-planner.png
+├── smart-workout-builder.png
+├── payassist-ai.jpg
+├── facial-expression-recognition.png
+├── payinsight-web.png               # PayInsight, web version
+├── payinsight-app.png               # PayInsight, app version
+├── nabdh-campus.png
+├── medtracker.png
 └── README.md
 ```
 
+## Run Locally
+
+No installation is needed. Open `index.html` in a browser, or serve the folder:
+
+```bash
+# Python
+python -m http.server 8000
+
+# Node
+npx serve .
+```
+
+Then visit `http://localhost:8000`.
+
+## Deployment
+
+The site is deployed with **GitHub Pages**:
+
+1. Push the files to the `main` branch of the repository.
+2. In **Settings → Pages**, select the `main` branch as the source.
+3. After a minute or two, the site is live at `https://bouassidachayma.github.io/portfolio/`.
+
+Use a hard refresh (`Ctrl + Shift + R`) after an update so the browser does not show a cached version.
+
+## Customizing
+
+- **Add a project:** copy an existing `project-card` block in `index.html`, then change the image, title, description, tags and GitHub link.
+- **Add a second photo to a project:** add `data-images="first.png,second.png"` and `data-labels="Label 1,Label 2"` to the `project-card` element. The popup then shows a switch between the photos.
+- **Contact form:** the form posts to a Formspree endpoint. To use another one, create a form on [formspree.io](https://formspree.io) and replace the `action` URL of `<form id="contactForm">`.
+
+## Contact
+
+- Email: [bouassidachayma@gmail.com](mailto:bouassidachayma@gmail.com)
+- LinkedIn: [linkedin.com/in/chayma-bouassida](https://www.linkedin.com/in/chayma-bouassida)
+- GitHub: [github.com/bouassidachayma](https://github.com/bouassidachayma)
+
 ## License
 
-© 2026 Chayma Bouassida
+© 2026 Chayma Bouassida. All rights reserved.
