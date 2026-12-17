@@ -19,7 +19,7 @@ Personal portfolio of **Chayma Bouassida**, final-year Software Engineering and 
 | Section | Content |
 | --- | --- |
 | Hero | Introduction and internship objective |
-| Tech & Tools | Languages, web & mobile, AI / backend, distributed systems & web services, databases, tools & IDEs, spoken languages, professional skills |
+| Tech & Tools | Languages, Web & Mobile, AI / Backend, Distributed Systems & Web Services, Databases, Tools & IDEs |
 | Featured Projects | 9 projects, each with screenshot, description, stack and GitHub link |
 | Experience | TELNET INC internship, Business Casual agile team project |
 | Education | Bachelor's in Génie Logiciel & Systèmes d'Information, CPGE MP, Baccalauréat; Gomycode and CSF Formation certifications |
@@ -34,9 +34,9 @@ Personal portfolio of **Chayma Bouassida**, final-year Software Engineering and 
 | **Smart Diet Planner** — personalized 7-day meal plans | Jakarta EE (Servlets, JSP), JDBC, MySQL |
 | **Smart Workout Builder** — weekly workout split generator | Jakarta EE (Servlets, JSP), CSS Grid |
 | **PayAssist AI** — Android app with a RAG service for payment-terminal support (TELNET internship) | Kotlin, Jetpack Compose, FastAPI, LangChain, ChromaDB, Ollama, Hilt, Room |
-| **Facial Expression Recognition** — RAF-DB, HOG features and SVM, with a real-time webcam app | Python, SVM, HOG, Jupyter |
+| **Facial Expression Robustness** — comparison of 11 ML/DL models on RAF-DB under five image degradations, with a real-time webcam app | Python, HOG, SVM, ResNet18, OpenCV, YuNet, Jupyter |
 | **PayInsight** — multi-channel payment monitoring platform (web and app versions) | XML/XSD/XPath, SOAP, JAXB, REST, MySQL |
-| **Nabdh Campus** — distributed campus fault radar | Java, RMI, JNDI, JMS, TCP Sockets, Maven |
+| **Nabdh Campus** — distributed campus fault radar | Java, RMI, JNDI, JMS, TCP/TLS, UDP, Swing, Maven, Docker, JUnit |
 | **MedTracker** — home pharmacy manager with multi-device sync | Java, Android, SQLite, TCP Sockets, JUnit |
 
 ## Tech Stack of the Site
@@ -52,8 +52,8 @@ Personal portfolio of **Chayma Bouassida**, final-year Software Engineering and 
 ```
 ├── index.html                       # Site (structure, styles and scripts)
 ├── favicon.svg                      # Favicon
-├── profile-photo.jpg                
-├── personal-portfolio.png           
+├── profile-photo.jpg                # Hero photo
+├── personal-portfolio.png           # Project screenshots
 ├── business-casual.png
 ├── smart-diet-planner.png
 ├── smart-workout-builder.png
@@ -65,6 +65,8 @@ Personal portfolio of **Chayma Bouassida**, final-year Software Engineering and 
 ├── medtracker.png
 └── README.md
 ```
+
+> Image file names are case-sensitive on GitHub Pages. They must match the names used in `index.html` exactly.
 
 ## Run Locally
 
@@ -94,6 +96,7 @@ Use a hard refresh (`Ctrl + Shift + R`) after an update so the browser does not 
 
 - **Add a project:** copy an existing `project-card` block in `index.html`, then change the image, title, description, tags and GitHub link.
 - **Add a second photo to a project:** add `data-images="first.png,second.png"` and `data-labels="Label 1,Label 2"` to the `project-card` element. The popup then shows a switch between the photos.
+- **Add a skill:** add a `<span>` inside the matching category of the Tech & Tools section.
 - **Contact form:** the form posts to a Formspree endpoint. To use another one, create a form on [formspree.io](https://formspree.io) and replace the `action` URL of `<form id="contactForm">`.
 
 ## Contact

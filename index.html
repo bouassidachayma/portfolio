@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Chayma Bouassida — Portfolio</title>
-  <meta name="description" content="Chayma Bouassida — Final-year Software Engineering student, Full-Stack Developer & UI/UX Designer. Portfolio of web, Android and AI-powered projects including PayAssist AI, Smart Diet Planner, and Smart Workout Builder.">
+  <meta name="description" content="Chayma Bouassida — Final-year Software Engineering student, Full-Stack Developer & UI/UX Designer. Portfolio of web, Android and AI-powered projects including PayAssist AI, MedTracker and Nabdh Campus.">
   <meta property="og:title" content="Chayma Bouassida — Portfolio">
   <meta property="og:description" content="Portfolio of web, Android and AI-powered projects.">
   <meta property="og:type" content="website">
@@ -253,7 +253,7 @@
     }
 
     .skills-group {
-      margin-bottom: 2.5rem;
+      margin-bottom: 1.5rem;
     }
     .skills-group__label {
       text-align: center;
@@ -262,7 +262,7 @@
       text-transform: uppercase;
       letter-spacing: 0.08em;
       color: var(--text-secondary);
-      margin-bottom: 1rem;
+      margin-bottom: 0.6rem;
     }
     .skills-list {
       display: flex;
@@ -714,7 +714,6 @@
 
     <section class="container reveal">
       <h2 class="section-title">Tech &amp; Tools</h2>
-
       <div class="skills-group">
         <p class="skills-group__label">Languages</p>
         <div class="skills-list">
@@ -725,21 +724,21 @@
       <div class="skills-group">
         <p class="skills-group__label">Web &amp; Mobile</p>
         <div class="skills-list">
-          <span>HTML5</span><span>CSS3</span><span>Angular</span><span>Jakarta EE (Servlets / JSP)</span><span>Jetpack Compose</span><span>Android</span>
+          <span>HTML5</span><span>CSS3</span><span>Angular</span><span>Jakarta EE (Servlets / JSP)</span><span>Jetpack Compose</span><span>Android</span><span>Java Swing</span>
         </div>
       </div>
 
       <div class="skills-group">
         <p class="skills-group__label">AI / Backend</p>
         <div class="skills-list">
-          <span>FastAPI</span><span>LangChain</span><span>Ollama</span><span>ChromaDB</span><span>Node.js</span><span>Machine Learning (SVM + HOG)</span>
+          <span>FastAPI</span><span>LangChain</span><span>Ollama</span><span>ChromaDB</span><span>Node.js</span><span>OpenCV</span><span>Machine Learning (SVM + HOG + ResNet18)</span><span>Deep Learning (CNN)</span>
         </div>
       </div>
 
       <div class="skills-group">
         <p class="skills-group__label">Distributed Systems &amp; Web Services</p>
         <div class="skills-list">
-          <span>TCP Sockets</span><span>Java RMI</span><span>JNDI</span><span>JMS</span><span>SOAP</span><span>Jakarta XML Web Services</span><span>JAXB</span><span>REST APIs</span><span>XML / XSD / XPath</span>
+          <span>TCP Sockets</span><span>UDP</span><span>TLS</span><span>Java RMI</span><span>JNDI</span><span>JMS</span><span>SOAP</span><span>Jakarta XML Web Services</span><span>JAXB</span><span>REST APIs</span><span>XML / XSD / XPath</span>
         </div>
       </div>
 
@@ -753,23 +752,10 @@
       <div class="skills-group">
         <p class="skills-group__label">Tools &amp; IDEs</p>
         <div class="skills-list">
-          <span>Git &amp; GitHub</span><span>Maven</span><span>JUnit</span><span>Postman</span><span>Jupyter Notebook</span><span>VS Code</span><span>Eclipse IDE for Enterprise Java and Web Developers (JEE)</span><span>Android Studio</span><span>Qt Designer</span><span>Cisco Packet Tracer</span>
+          <span>Git &amp; GitHub</span><span>Maven</span><span>Docker</span><span>JUnit</span><span>Postman</span><span>Jupyter Notebook</span><span>VS Code</span><span>Eclipse IDE for Enterprise Java and Web Developers (JEE)</span><span>Android Studio</span><span>Qt Designer</span><span>Cisco Packet Tracer</span>
         </div>
       </div>
 
-      <div class="skills-group">
-        <p class="skills-group__label">Spoken languages</p>
-        <div class="skills-list">
-          <span>Arabic (native)</span><span>English (advanced)</span><span>French (professional proficiency)</span>
-        </div>
-      </div>
-
-      <div class="skills-group">
-        <p class="skills-group__label">Professional &amp; Soft skills</p>
-        <div class="skills-list">
-          <span>Responsive Design</span><span>Agile Methodologies</span><span>Problem Solving</span><span>Team Collaboration</span><span>Adaptability</span><span>Strong Communication</span><span>Continuous Learning</span><span>Time Management</span><span>Rigor</span><span>Fast learner</span>
-        </div>
-      </div>
     </section>
 
     <section id="projects" class="container reveal">
@@ -799,7 +785,7 @@
           <div class="project-card__content">
             <h3 class="project-card__title">Business Casual – Meal Platform</h3>
             <p class="project-card__description">Agile team project: a meal platform that generates personalized meal plans from each user's health goals, dietary preferences, and allergies. I designed and implemented the user questionnaire that drives the plan generation.</p>
-            <div class="project-card__tech"><span>Angular</span><span>Node.js</span><span>SQLite</span><span>PostMan</span></div>
+            <div class="project-card__tech"><span>Angular</span><span>Node.js</span><span>SQLite</span><span>Postman</span></div>
           </div>
         </div>
 
@@ -841,11 +827,7 @@
           <div class="project-card__content">
             <h3 class="project-card__title">PayAssist AI – TELNET Internship</h3>
             <p class="project-card__description">A full-stack Android app backed by a RAG service that gives merchants and cashiers documentation-grounded answers to payment-terminal errors, with a transaction and dashboard system. Delivered with code, GitHub repository, formal report and final presentation/defense.</p>
-            <div class="project-card__tech">
-              <span>Kotlin</span><span>Jetpack Compose</span><span>FastAPI</span>
-              <span>LangChain</span><span>ChromaDB</span><span>Ollama</span>
-              <span>Hilt</span><span>Room</span>
-            </div>
+            <div class="project-card__tech"><span>Kotlin</span><span>Jetpack Compose</span><span>FastAPI</span><span>LangChain</span><span>ChromaDB</span><span>Ollama</span><span>Hilt</span><span>Room</span></div>
             <div class="project-card__links">
               <a href="https://github.com/bouassidachayma/PayAssistAI.git" class="project-card__link" target="_blank">GitHub →</a>
             </div>
@@ -855,14 +837,14 @@
         <!-- Facial Expression Recognition -->
         <div class="project-card">
           <div class="project-card__media">
-            <img src="facial-expression-recognition.png" alt="Facial Expression Recognition project interface" loading="lazy">
+            <img src="facial-expression-recognition.png" alt="Real-time facial expression recognition app detecting a Fear expression, using a fine-tuned ResNet18 and the YuNet face detector" loading="lazy">
           </div>
           <div class="project-card__content">
-            <h3 class="project-card__title">Facial Expression Recognition – SVM + HOG</h3>
-            <p class="project-card__description">A machine-learning project on facial expression recognition using the RAF-DB dataset, with HOG features and an SVM classifier, plus a real-time webcam application. Pair project, presented with a Jupyter notebook and a slide deck.</p>
-            <div class="project-card__tech"><span>Python</span><span>SVM</span><span>HOG</span><span>RAF-DB</span><span>Jupyter</span></div>
+            <h3 class="project-card__title">Facial Expression Robustness – 11 Models on RAF-DB</h3>
+            <p class="project-card__description">A comparative study of 11 machine-learning and deep-learning models on RAF-DB, tested on the clean test set and under five image degradations. The fine-tuned ResNet18 is the best (81.8% accuracy, macro-F1 0.74) and loses only 4.2 points under Gaussian noise, while most HOG-based models lose 12 to 29. The best model runs in a real-time webcam app with YuNet face detection and temporal smoothing.</p>
+            <div class="project-card__tech"><span>Python</span><span>HOG</span><span>SVM</span><span>ResNet18</span><span>OpenCV</span><span>YuNet</span><span>RAF-DB</span><span>Jupyter</span></div>
             <div class="project-card__links">
-              <a href="https://github.com/bouassidachayma/FacialExpressionRecognition.git" class="project-card__link" target="_blank">GitHub →</a>
+              <a href="https://github.com/bouassidachayma/Facial_Expression_Robustness.git" class="project-card__link" target="_blank">GitHub →</a>
             </div>
           </div>
         </div>
@@ -889,8 +871,8 @@
           </div>
           <div class="project-card__content">
             <h3 class="project-card__title">Nabdh Campus – Distributed Fault Radar</h3>
-            <p class="project-card__description">A campus fault radar: user reports are grouped into incidents, the impacted classes are identified, and a replacement room is recommended. A distributed Java application using RMI/JNDI, JMS and TCP sockets, structured as a multi-module Maven project. Solo project.</p>
-            <div class="project-card__tech"><span>Java</span><span>RMI</span><span>JNDI</span><span>JMS</span><span>TCP Sockets</span><span>Maven</span></div>
+            <p class="project-card__description">A campus fault radar: student reports are grouped into live incidents, the impacted classes are estimated, and a replacement room is recommended. Failing equipment is detected automatically from UDP heartbeats. A distributed Java application combining RMI callbacks, JNDI, durable JMS subscriptions with selectors, and a TLS-secured TCP operator room, with a Swing GUI, Docker support and 40 JUnit tests.</p>
+            <div class="project-card__tech"><span>Java</span><span>RMI</span><span>JNDI</span><span>JMS</span><span>TCP/TLS</span><span>UDP</span><span>Swing</span><span>Maven</span><span>Docker</span><span>JUnit</span></div>
             <div class="project-card__links">
               <a href="https://github.com/bouassidachayma/NabdhCampus.git" class="project-card__link" target="_blank" rel="noopener noreferrer">GitHub →</a>
             </div>
