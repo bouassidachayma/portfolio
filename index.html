@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Chayma Bouassida — Portfolio</title>
-  <meta name="description" content="Chayma Bouassida — Final-year Software Engineering student, Full-Stack Developer & UI/UX Designer. Portfolio of web, Android and AI-powered projects including PayAssist AI, MedTracker and Nabdh Campus.">
+  <meta name="description" content="Chayma Bouassida — Final-year Software Engineering student, Full-Stack Developer & UI/UX Designer. Portfolio of web, Android and AI-powered projects including PayAssist AI, Smart Diet Planner, and Smart Workout Builder.">
   <meta property="og:title" content="Chayma Bouassida — Portfolio">
   <meta property="og:description" content="Portfolio of web, Android and AI-powered projects.">
   <meta property="og:type" content="website">
@@ -230,6 +230,19 @@
       transform: translateY(-3px);
       box-shadow: 0 8px 18px rgba(232, 160, 160, 0.4);
     }
+    .button--secondary {
+      background: transparent;
+      color: var(--accent-dark);
+      box-shadow: inset 0 0 0 2px var(--accent);
+    }
+    .button--secondary:hover {
+      background: var(--accent);
+      color: white;
+      transform: translateY(-3px);
+    }
+    body.dark .button--secondary:hover {
+      color: #2a2323;
+    }
     .hero__cta {
       display: flex;
       gap: 1rem;
@@ -256,7 +269,7 @@
     }
 
     .skills-group {
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.8rem;
     }
     .skills-group__label {
       text-align: center;
@@ -725,6 +738,7 @@
         <p class="hero__objective">Final-year Software Engineering and Information Systems student seeking a PFE internship in AI-powered applications or full-stack software development.</p>
         <div class="hero__cta">
           <a href="#projects" class="button button--primary">See my work</a>
+          <a href="CV_Bouassida_Chayma.pdf" class="button button--secondary" download>Download CV</a>
         </div>
       </div>
       <div class="hero__image">
@@ -758,7 +772,7 @@
       <div class="skills-group">
         <p class="skills-group__label">Distributed Systems &amp; Web Services</p>
         <div class="skills-list">
-          <span>TCP Sockets</span><span>UDP</span><span>TLS</span><span>Java RMI</span><span>JNDI</span><span>JMS</span><span>SOAP</span><span>Jakarta XML Web Services</span><span>JAXB</span><span>REST APIs</span><span>XML / XSD / XPath</span>
+          <span>TCP Sockets</span><span>UDP</span><span>TLS</span><span>Java RMI</span><span>JNDI</span><span>JMS</span><span>SOAP</span><span>Jakarta XML Web Services</span><span>JAXB</span><span>REST APIs</span><span>XML / XSD / XPath</span><span>Hadoop (HDFS / YARN)</span><span>ZooKeeper</span>
         </div>
       </div>
 
@@ -772,7 +786,7 @@
       <div class="skills-group">
         <p class="skills-group__label">Tools &amp; IDEs</p>
         <div class="skills-list">
-          <span>Git &amp; GitHub</span><span>Maven</span><span>Docker</span><span>JUnit</span><span>Postman</span><span>Jupyter Notebook</span><span>VS Code</span><span>Eclipse IDE for Enterprise Java and Web Developers (JEE)</span><span>Android Studio</span><span>Qt Designer</span><span>Cisco Packet Tracer</span>
+          <span>Git &amp; GitHub</span><span>Maven</span><span>Docker</span><span>Prometheus</span><span>Grafana</span><span>JUnit</span><span>Postman</span><span>Jupyter Notebook</span><span>VS Code</span><span>Eclipse IDE for Enterprise Java and Web Developers (JEE)</span><span>Android Studio</span><span>Qt Designer</span><span>Cisco Packet Tracer</span>
         </div>
       </div>
 
@@ -903,6 +917,21 @@
           </div>
         </div>
 
+        <!-- HDFS High Availability -->
+        <div class="project-card" data-images="hdfs-ha-prometheus.png,hdfs-ha-grafana.png" data-labels="Prometheus targets,Grafana dashboard">
+          <div class="project-card__media project-card__media--placeholder">
+            <img src="hdfs-ha-prometheus.png" alt="Prometheus targets page showing the HDFS NameNodes, DataNodes and node exporters all up" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="project-card__content">
+            <h3 class="project-card__title">HDFS High Availability – Hadoop Cluster</h3>
+            <p class="project-card__description">A highly available Hadoop cluster on three virtual machines (master, slave1, slave2): active/standby NameNodes with JournalNodes and ZooKeeper/ZKFC automatic failover, plus YARN ResourceManager HA, extended with a migration to Hadoop 3.3.6. Monitored with Prometheus and Grafana, and documented in a full step-by-step report.</p>
+            <div class="project-card__tech"><span>Hadoop</span><span>HDFS HA</span><span>YARN HA</span><span>ZooKeeper</span><span>Prometheus</span><span>Grafana</span></div>
+            <div class="project-card__links">
+              <a href="hdfs-ha-report.pdf" class="project-card__link" target="_blank" rel="noopener noreferrer">Project report (PDF) →</a>
+            </div>
+          </div>
+        </div>
+
         <!-- MedTracker -->
         <div class="project-card">
           <div class="project-card__media">
@@ -928,12 +957,6 @@
           <h3 class="timeline__title">Software Developer Intern</h3>
           <div class="timeline__company">TELNET INC</div>
           <p class="timeline__description">Built PayAssist AI: a full-stack Android app backed by a RAG service giving merchants and cashiers documentation-grounded answers to payment-terminal errors, with a transaction and dashboard system. Delivered the complete project: code, GitHub repository, formal report and final presentation/defense. Stack: Kotlin, Jetpack Compose, FastAPI, LangChain, ChromaDB, Ollama, Hilt, Room.</p>
-        </div>
-        <div class="timeline__item">
-          <div class="timeline__date">2026</div>
-          <h3 class="timeline__title">Frontend Developer & UI/UX Designer</h3>
-          <div class="timeline__company">Business Casual Project · Agile Team</div>
-          <p class="timeline__description">Designed and implemented the user questionnaire (health goals, dietary preferences, allergies) that drives personalized meal-plan generation. Stack: Angular, Node.js, SQLite.</p>
         </div>
       </div>
     </section>
