@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Chayma Bouassida — Portfolio</title>
-  <meta name="description" content="Chayma Bouassida — Final-year Software Engineering student, Full-Stack Developer & UI/UX Designer. Portfolio of web, Android and AI-powered projects including PayAssist AI, Smart Diet Planner, and Smart Workout Builder.">
+  <meta name="description" content="Chayma Bouassida — Final-year Software Engineering student, Full-Stack Developer & UI/UX Designer. Portfolio of web, Android and AI-powered projects including PayAssist AI, MedTracker and Nabdh Campus.">
   <meta property="og:title" content="Chayma Bouassida — Portfolio">
   <meta property="og:description" content="Portfolio of web, Android and AI-powered projects.">
   <meta property="og:type" content="website">
@@ -772,7 +772,7 @@
       <div class="skills-group">
         <p class="skills-group__label">Distributed Systems &amp; Web Services</p>
         <div class="skills-list">
-          <span>TCP Sockets</span><span>UDP</span><span>TLS</span><span>Java RMI</span><span>JNDI</span><span>JMS</span><span>SOAP</span><span>Jakarta XML Web Services</span><span>JAXB</span><span>REST APIs</span><span>XML / XSD / XPath</span><span>Hadoop (HDFS / YARN)</span><span>ZooKeeper</span>
+          <span>TCP Sockets</span><span>UDP</span><span>TLS</span><span>Java RMI</span><span>JNDI</span><span>JMS</span><span>SOAP</span><span>Jakarta XML Web Services</span><span>JAXB</span><span>REST APIs</span><span>XML / XSD / XPath</span><span>Hadoop (HDFS / YARN)</span><span>ZooKeeper</span><span>Packet Capture (Npcap)</span><span>Windows Firewall</span>
         </div>
       </div>
 
@@ -786,7 +786,7 @@
       <div class="skills-group">
         <p class="skills-group__label">Tools &amp; IDEs</p>
         <div class="skills-list">
-          <span>Git &amp; GitHub</span><span>Maven</span><span>Docker</span><span>Prometheus</span><span>Grafana</span><span>JUnit</span><span>Postman</span><span>Jupyter Notebook</span><span>VS Code</span><span>Eclipse IDE for Enterprise Java and Web Developers (JEE)</span><span>Android Studio</span><span>Qt Designer</span><span>Cisco Packet Tracer</span>
+          <span>Git &amp; GitHub</span><span>Maven</span><span>Docker</span><span>Prometheus</span><span>Grafana</span><span>JUnit</span><span>Postman</span><span>Wireshark</span><span>PowerShell</span><span>Jupyter Notebook</span><span>VS Code</span><span>Eclipse IDE for Enterprise Java and Web Developers (JEE)</span><span>Android Studio</span><span>Qt Designer</span><span>Cisco Packet Tracer</span>
         </div>
       </div>
 
@@ -943,6 +943,21 @@
             <div class="project-card__tech"><span>Java</span><span>Android</span><span>SQLite</span><span>TCP Sockets</span><span>JUnit</span></div>
             <div class="project-card__links">
               <a href="https://github.com/bouassidachayma/MedTracker.git" class="project-card__link" target="_blank" rel="noopener noreferrer">GitHub →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- App-Traffic Profiler -->
+        <div class="project-card">
+          <div class="project-card__media project-card__media--placeholder">
+            <img src="app-traffic-profiler.png" alt="App-Traffic Profiler cybersecurity tool analyzing the network traffic of an application" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="project-card__content">
+            <h3 class="project-card__title">App-Traffic Profiler – Least-Privilege Advisor</h3>
+            <p class="project-card__description">A three-phase cybersecurity tool for Windows. It learns an application's normal network behavior from a 30-second Npcap capture, generates least-privilege Windows Firewall rules with PowerShell apply and rollback scripts, then detects traffic drift to an unexpected port, logs an alert and automatically creates a Block rule. Documented limitation: in my loopback tests, Windows Firewall did not filter the blocked traffic. Solo project for the Cybersecurity course.</p>
+            <div class="project-card__tech"><span>Python</span><span>Npcap</span><span>Wireshark</span><span>PowerShell</span><span>Windows Firewall</span></div>
+            <div class="project-card__links">
+              <a href="https://github.com/bouassidachayma/LSI3_MiniProjet_G26_BOUASSIDA.git" class="project-card__link" target="_blank" rel="noopener noreferrer">GitHub →</a>
             </div>
           </div>
         </div>
